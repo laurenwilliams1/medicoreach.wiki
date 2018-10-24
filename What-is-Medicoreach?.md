@@ -11,6 +11,5 @@ Is Medicoreach offers Guarantee about their B2B marketing list?
 Yes, at Medicoreach they offer more than 90% success rate for all their marketing list.
 
 How to contact Medicoreach?
-Site: https://www.medicoreach.com
 Ph No: 1-888-664-9690
 Email: Sales@medicoreach.com
