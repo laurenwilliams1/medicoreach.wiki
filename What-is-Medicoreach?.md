@@ -1,4 +1,4 @@
-Medicoreach offers a wide variety of B2B marketing outbound data solutions for healthcare industries which helps to increase their business growth. The official website of the Medicoreach is [https://www.medicoreach.com](Medicoreach).
+Medicoreach offers a wide variety of B2B marketing outbound data solutions for healthcare industries which helps to increase their business growth. The official website of the Medicoreach is [https://www.medicoreach.com](https://www.medicoreach.com)
 
 **What categories Medicoreach is currently offering?**
 
